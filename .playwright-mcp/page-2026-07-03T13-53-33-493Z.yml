@@ -1,0 +1,23 @@
+- generic [ref=f1e3]:
+  - generic [ref=f1e5]:
+    - heading "React Component Generator" [level=1] [ref=f1e7]
+    - generic [ref=f1e9]:
+      - generic [ref=f1e11]:
+        - img [ref=f1e13]
+        - paragraph [ref=f1e16]: Start a conversation to generate React components
+        - paragraph [ref=f1e17]: I can help you create buttons, forms, cards, and more
+      - generic [ref=f1e20]:
+        - textbox "Describe the React component you want to create..." [ref=f1e21]
+        - button [disabled] [ref=f1e22]:
+          - img [ref=f1e23]
+  - separator [ref=f1e26]
+  - generic [ref=f1e28]:
+    - generic [ref=f1e29]:
+      - tablist [ref=f1e31]:
+        - tab "Preview" [selected] [ref=f1e32]
+        - tab "Code" [ref=f1e33]
+      - generic [ref=f1e34]:
+        - button "Sign In" [ref=f1e35]
+        - button "Sign Up" [ref=f1e36]
+    - iframe [ref=f1e39]:
+      
